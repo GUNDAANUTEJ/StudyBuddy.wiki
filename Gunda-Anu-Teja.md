@@ -1,3 +1,15 @@
+#### Sunday, January 30,2022
+
+* Working on our application study buddy and initializing with the front-end and login to the application.
+* Worked on the heroku deployment which is explained in the class and successfully able to connect to my github profile and able to access logout which is redirecting to the heroku deployment application page.
+
+
+#### Friday, January 28, 2022
+
+* Worked on the Heroku application. Created new heroku application and connected to github. Connected with github auth0 account and succesfully loggedin. Connected github to auth0 application login. Having issues to connect github profile and unable to view logout option.
+* Given grading to the one who is assigned to me in the peer review.
+
+
 #### Monday, January 24, 2022
 
 * Meeting with the group members. Discussed about the milestones required to created. 
