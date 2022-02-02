@@ -1,3 +1,9 @@
+### Friday, January 28, 2022
+
+* worked on Heroku application.  Created new Heroku application and successfully connected to git hub.
+* connected git hub to authO application login.
+* gave grade to the one who was assigned to me in the peer review. 
+
 ### Monday, January 24,2022
 
 * Gathered with the team and discussed the previous work that we had done and also about the milestones to be created 
