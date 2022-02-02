@@ -1,3 +1,7 @@
+### Sunday, January 30, 2022
+
+* worked on Heroku deployment which is explained in the class and successfully added logout button.
+
 ### Friday, January 28, 2022
 
 * worked on Heroku application.  Created new Heroku application and successfully connected to git hub.
