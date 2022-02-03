@@ -1,3 +1,10 @@
+### Friday, January 30, 2022.
+
+* Created new application in the auth0 and Heroku accounts. Forked the auth0-node-login GitHub repository from professors repository and edited as required.
+* Connected Heroku application, auth0 application and auth0-node-login. Created 0Auth application(Auth0-GitHub-DC) in the GitHub developer settings.
+* Working in our GDP project front end application.
+
+
 ### Monday, January 24, 2022.
 
 * We had a group meeting in the afternoon and had a discussion about required milestones.
