@@ -1,3 +1,7 @@
+### Monday, February 07.2022
+
+* Attend the class and worked on 02-07 and discussed about the project.
+
 
 ### Sunday, January 30, 2022
 
