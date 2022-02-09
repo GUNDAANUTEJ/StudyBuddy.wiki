@@ -1,8 +1,10 @@
-### Monday, February 07.2022
+### Monday, February 07,2022
 
 * Attend the class and worked on 02-07 and discussed about the project.
 
+### Friday, February 04,2022
 
+* Worked on Study Buddy Git hub repository and created an account in swagger API.
 ### Sunday, January 30, 2022
 
 * worked on Heroku application.  Created new Heroku application and successfully connected to git hub.
