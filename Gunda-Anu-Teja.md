@@ -1,3 +1,14 @@
+#### Monday, February 07,2022
+
+* Created the milestones in our project studybuddy remote repository code.
+
+
+#### Friday, February 04,2022
+
+* Worked on start documentation milestone. Created the study buddy doc github repository with index.html and favourite.css file by forming a github hosting page. [](gundaanutej.github.io/study-buddy-doc/).
+* Created an account in swagger API. Learning about its working and usage. 
+
+
 #### Sunday, January 30,2022
 
 * Working on our application study buddy and initializing with the front-end and login to the application.
@@ -12,8 +23,8 @@
 
 #### Monday, January 24, 2022
 
-* Meeting with the group members. Discussed about the milestones required to created. 
-* Discussed about the keys areas. About Issues which might occur during the project and how to rectify them.
+* Meeting with the group members. Discussed about the milestones required in studybuddy project. 
+* Discussed about the key areas. About Issues which might occur during the project and how to rectify them.
 
 
 #### Thursday, January 20, 2022
