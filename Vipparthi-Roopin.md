@@ -1,3 +1,12 @@
+### Sunday, February 13,2022.
+
+* Worked on signup page and created the jsx file and updated to the github
+
+### Saturday, February 5,2022.
+
+* Worked on signup page. Making the tests as required.
+
+
 ### Friday, January 30, 2022.
 
 * Created new application in the auth0 and Heroku accounts. Forked the auth0-node-login GitHub repository from professors repository and edited as required.
