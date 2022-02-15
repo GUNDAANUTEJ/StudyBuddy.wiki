@@ -1,6 +1,16 @@
+#### Sunday, February 13,2022
+
+* Worked on index page and Updated index.jsx file in remote github.
+
+
+#### Saturday, February 12,2022
+
+* Working on index.jsx page file connecting with login and signup pages.
+
+
 #### Monday, February 07,2022
 
-* Created the milestones in our project studybuddy remote repository code.
+* Created the milestones in our project studybuddy remote repository code. [Milestones Link](https://github.com/GUNDAANUTEJ/StudyBuddy/milestones)
 
 
 #### Friday, February 04,2022
