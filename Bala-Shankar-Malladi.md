@@ -1,3 +1,7 @@
+### Thursday, February 17,2022
+
+* Worked on the Login.jsx file login page front end.
+
 ### Monday, February 07,2022
 
 * Attend the class and worked on 02-07 and discussed about the project.
