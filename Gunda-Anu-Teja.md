@@ -1,3 +1,8 @@
+#### Friday, February 17,2022
+
+* Working on Github Actions and committed the file.
+* Working on index.html page and updated the file. 
+
 #### Sunday, February 13,2022
 
 * Worked on index page and Updated index.jsx file in remote github.
