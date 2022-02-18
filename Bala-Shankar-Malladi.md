@@ -1,6 +1,10 @@
 ### Thursday, February 17,2022
 
-* Worked on the Login.jsx file login page front end.
+* Worked on the App.jsx file login page front end.
+
+## Monday, February 14,2022
+
+* Worked on Login.jsx login page front end. 
 
 ### Monday, February 07,2022
 
