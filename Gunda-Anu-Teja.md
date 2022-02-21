@@ -1,3 +1,7 @@
+#### Saturday, February 18,2022
+
+* Worked on milestone : Implement Initial Actions/Features. Created GitHub Actions yaml file, Google Analytics and submitted
+
 #### Friday, February 17,2022
 
 * Working on Github Actions and committed the file.
