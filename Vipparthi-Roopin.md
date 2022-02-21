@@ -1,3 +1,11 @@
+### Friday, February 18th,2022.
+
+* Worked on milestone - Implement Initial Actions/Features.
+
+### Thursday, February 17th,2022.
+
+* Worked on collections javascript  in the backend.
+
 ### Sunday, February 13,2022.
 
 * Worked on signup page and created the jsx file and updated to the github
