@@ -1,7 +1,7 @@
 ### Saturday, February 19, 2022
 
 * Collaborated with team and worked on milestones.
-* I worked on github actions and yml files.
+* I worked on github actions and google analytics.
 
 ### Thursday, February 17,2022
 
