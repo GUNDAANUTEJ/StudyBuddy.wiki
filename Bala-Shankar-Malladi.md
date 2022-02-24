@@ -1,3 +1,7 @@
+### Saturday, February 19, 2022
+
+* Collaborated with team and worked on milestones
+
 ### Thursday, February 17,2022
 
 * Worked on the App.jsx file login page front end.
