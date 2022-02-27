@@ -2,6 +2,8 @@
 
 ### Wednesday, February 23,2022
 
+* Worked on courses and dashboard tab
+
 ### Saturday, February 19, 2022
 
 * Collaborated with team and worked on milestones.
