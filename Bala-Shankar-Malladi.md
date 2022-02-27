@@ -1,8 +1,11 @@
 ### Sunday, February 27,2022
 
-### Wednesday, February 23,2022
+* Worked on notifications and sidebar javaScript tabs.
+* Committed all the four notifications.js, sidebar.js, courses.js, dashboard.js to the remote repo.
 
-* Worked on courses and dashboard tab
+### Wednesday, February 23, 2022
+
+* Worked on courses and dashboard javascript tabs.
 
 ### Saturday, February 19, 2022
 
