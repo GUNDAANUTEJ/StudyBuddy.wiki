@@ -1,3 +1,11 @@
+### Monday, February 28th,2022.
+
+* Worked on storage files.
+
+### Wednesday, February 23th,2022.
+
+* Worked on notifications and sidebar javaScript tabs.
+
 ### Friday, February 18th,2022.
 
 * Worked on milestone - Implement Initial Actions/Features.
