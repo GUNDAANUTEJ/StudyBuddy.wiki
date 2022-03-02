@@ -1,3 +1,11 @@
+#### Monday, February 28,2022
+
+* Updated app.js and added additional required packages in backend
+
+#### Wednesday, February 23,2022
+
+* Working on backend app.js. Solved running errors. Added bottom links at the bottom on the front-end opening page.
+
 #### Saturday, February 18,2022
 
 * Worked on milestone : Implement Initial Actions/Features. Created GitHub Actions yaml file, Google Analytics and submitted
