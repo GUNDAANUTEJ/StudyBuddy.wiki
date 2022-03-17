@@ -34,3 +34,8 @@
 
 - Status for running application 
 
+* Swagger is not yet mentioned.
+* Login and Register pages are created.
+* Bottom dashboar links are created.
+
+![Screenshot (300)](https://user-images.githubusercontent.com/77635770/158741542-a9998142-4035-48e0-a7dc-187598398d85.png)
