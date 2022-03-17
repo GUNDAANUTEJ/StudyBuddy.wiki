@@ -32,10 +32,19 @@
 ![Screenshot (298)](https://user-images.githubusercontent.com/77635770/158741048-7f26331d-5c77-4f5b-ac31-7b8b69b7f5d6.png)
 ![Screenshot (299)](https://user-images.githubusercontent.com/77635770/158741057-f6b4a993-4cc7-4568-9c4e-0e04be038a6b.png)
 
-- Status for running application 
+### Status for running application 
 
 * Swagger is not yet mentioned.
 * Login and Register pages are created.
 * Bottom dashboar links are created.
 
 ![Screenshot (300)](https://user-images.githubusercontent.com/77635770/158741542-a9998142-4035-48e0-a7dc-187598398d85.png)
+
+* Caution : "To fill all the fields in case if forgotten any field to fill", is provided.
+
+![Screenshot (302)](https://user-images.githubusercontent.com/77635770/158742061-66117100-3fa6-4be1-9ed6-3f05377f6696.png)
+![Screenshot (301)](https://user-images.githubusercontent.com/77635770/158741926-c8dda2c8-2c3d-46f8-b6e3-1a27112d83d1.png)
+
+* Unable to register and login for now
+
+![Screenshot (303)](https://user-images.githubusercontent.com/77635770/158742747-76818ef7-449e-4766-a922-dc2adaa0b8b9.png)
