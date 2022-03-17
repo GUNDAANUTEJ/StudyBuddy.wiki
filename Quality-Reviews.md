@@ -23,9 +23,14 @@
 ![Screenshot (292)](https://user-images.githubusercontent.com/77635770/158738136-014ff870-4b78-444e-95db-b73f2f19ae5d.png)
 ![Screenshot (293)](https://user-images.githubusercontent.com/77635770/158738151-6fec9261-9fc3-4001-8515-89c52b2b5ff0.png)
 
-- wiki updates (Sri Satya Mamidala)
+- wiki updates (Sowmya Yalamarthi)
 
-
+![Screenshot (294)](https://user-images.githubusercontent.com/77635770/158740999-63bb849b-ce63-4919-9000-7a9cf3222e03.png)
+![Screenshot (295)](https://user-images.githubusercontent.com/77635770/158741015-6208a531-fc44-4f64-b3dc-67ff44887f4b.png)
+![Screenshot (296)](https://user-images.githubusercontent.com/77635770/158741024-7b135f44-8f84-43fd-bb0f-2594df21ab13.png)
+![Screenshot (297)](https://user-images.githubusercontent.com/77635770/158741043-5941c3e8-07bc-4c34-856c-edef37cdd5dd.png)
+![Screenshot (298)](https://user-images.githubusercontent.com/77635770/158741048-7f26331d-5c77-4f5b-ac31-7b8b69b7f5d6.png)
+![Screenshot (299)](https://user-images.githubusercontent.com/77635770/158741057-f6b4a993-4cc7-4568-9c4e-0e04be038a6b.png)
 
 - Status for running application 
 
