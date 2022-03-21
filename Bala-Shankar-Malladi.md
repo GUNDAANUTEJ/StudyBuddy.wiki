@@ -1,3 +1,7 @@
+### Thursday, March 03, 2022
+
+* Collaborated with team and make sure that all the things working properly.
+
 ### Sunday, February 27,2022
 
 * Worked on notifications and sidebar javaScript tabs.
