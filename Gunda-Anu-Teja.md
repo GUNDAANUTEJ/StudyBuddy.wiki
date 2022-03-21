@@ -1,6 +1,13 @@
+#### Saturday, March 19,2022
+* Working on [Swagger](https://app.swaggerhub.com/apis/school527/studybuddydoc-api/1.0.0) with [Swagger Api](https://support.smartbear.com/swaggerhub/docs/tutorials/writing-swagger-definitions.html)
+
+#### Friday, March 04,2022
+
+* Made a group work on Release-Beta assignment for submittion. [Release-Beta](https://nwmissouri.instructure.com/courses/42581/assignments/646086) 
+
 #### Wednesday, March 02,2022
 
-* Working on Pre-Beta assignment for the submission.
+* Worked and submitted Pre-Beta assignment. [Pre-Beta](https://nwmissouri.instructure.com/courses/42581/assignments/664668)
 
 #### Monday, February 28,2022
 
