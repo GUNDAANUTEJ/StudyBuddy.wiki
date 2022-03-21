@@ -1,3 +1,7 @@
+### Saturday, March 19, 2022
+
+* Worked on swagger functions.
+
 ### Thursday, March 03, 2022
 
 * Collaborated with team and make sure that all the things working properly.
