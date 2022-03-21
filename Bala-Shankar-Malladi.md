@@ -20,6 +20,10 @@
 
 * Worked on Login.jsx login page front end. 
 
+### Thursday, February 10,2022
+
+* Collaborated with team and discuss the things and discussed about front-end
+
 ### Monday, February 07,2022
 
 * Attend the class and worked on 02-07 and discussed about the project.
