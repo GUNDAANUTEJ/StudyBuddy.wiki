@@ -2,9 +2,10 @@
 
 * Worked on swagger functions.
 
-### Thursday, March 03, 2022
+### Friday, March 034, 2022
 
 * Collaborated with team and make sure that all the things working properly.
+* Submitted the group submission on Release Beta things.
 
 ### Sunday, February 27,2022
 
