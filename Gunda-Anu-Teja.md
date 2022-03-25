@@ -1,53 +1,53 @@
-#### Saturday, March 19,2022
+#### Saturday, March 19, 2022
 * Working on [Swagger](https://app.swaggerhub.com/apis/school527/studybuddydoc-api/1.0.0) with [Swagger Api](https://support.smartbear.com/swaggerhub/docs/tutorials/writing-swagger-definitions.html)
 
-#### Friday, March 04,2022
+#### Friday, March 04, 2022
 
 * Made a group work on Release-Beta assignment for submittion. [Release-Beta](https://nwmissouri.instructure.com/courses/42581/assignments/646086) 
 
-#### Wednesday, March 02,2022
+#### Wednesday, March 02, 2022
 
 * Worked and submitted Pre-Beta assignment. [Pre-Beta](https://nwmissouri.instructure.com/courses/42581/assignments/664668)
 
-#### Monday, February 28,2022
+#### Monday, February 28, 2022
 
 * Updated app.js and added additional required packages in backend
 
-#### Wednesday, February 23,2022
+#### Wednesday, February 23, 2022
 
 * Working on backend app.js. Solved running errors. Added bottom links at the bottom on the front-end opening page.
 
-#### Saturday, February 18,2022
+#### Saturday, February 18, 2022
 
 * Worked on milestone : Implement Initial Actions/Features. Created GitHub Actions yaml file, Google Analytics and submitted
 
-#### Friday, February 17,2022
+#### Friday, February 17, 2022
 
 * Working on Github Actions and committed the file.
 * Working on index.html page and updated the file. 
 
-#### Sunday, February 13,2022
+#### Sunday, February 13, 2022
 
 * Worked on index page and Updated index.jsx file in remote github.
 
 
-#### Saturday, February 12,2022
+#### Saturday, February 12, 2022
 
 * Working on index.jsx page file connecting with login and signup pages.
 
 
-#### Monday, February 07,2022
+#### Monday, February 07, 2022
 
 * Created the milestones in our project studybuddy remote repository code. [Milestones Link](https://github.com/GUNDAANUTEJ/StudyBuddy/milestones)
 
 
-#### Friday, February 04,2022
+#### Friday, February 04, 2022
 
 * Worked on start documentation milestone. Created the study buddy doc github repository with index.html and favourite.css file by forming a github hosting page. [](gundaanutej.github.io/study-buddy-doc/).
 * Created an account in swagger API. Learning about its working and usage. 
 
 
-#### Sunday, January 30,2022
+#### Sunday, January 30, 2022
 
 * Working on our application study buddy and initializing with the front-end and login to the application.
 * Worked on the heroku deployment which is explained in the class and successfully able to connect to my github profile and able to access logout which is redirecting to the heroku deployment application page.
