@@ -1,3 +1,6 @@
+#### Saturday, March 26, 2022
+* Working on Auth0 github login button for the security purpose before loggin into the application. Reference used from [video1](https://www.youtube.com/watch?v=MqczHS3Z2bc&ab_channel=codeSTACKr) [video2](https://www.youtube.com/watch?v=J5wsRkAUEEM&ab_channel=CooperCodes)
+
 #### Saturday, March 19, 2022
 * Working on [Swagger](https://app.swaggerhub.com/apis/school527/studybuddydoc-api/1.0.0) with [Swagger Api](https://support.smartbear.com/swaggerhub/docs/tutorials/writing-swagger-definitions.html)
 
