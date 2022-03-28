@@ -1,3 +1,7 @@
+### Thursday, March 24,2022
+
+* Working on Github auth0 login button for security purposes.
+
 ### Saturday, March 19, 2022
 
 * Worked on swagger functions.
