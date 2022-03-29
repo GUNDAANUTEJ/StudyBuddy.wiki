@@ -1,3 +1,6 @@
+#### Monday, March 28, 2022
+* Updating the footer with wiki and actions buttons which will navigate to corresponding pages. [Footer](https://study-buddy-frontend.herokuapp.com/)
+
 #### Saturday, March 26, 2022
 * Working on Auth0 github login button for the security purpose before loggin into the application. Reference used from [video1](https://www.youtube.com/watch?v=MqczHS3Z2bc&ab_channel=codeSTACKr) [video2](https://www.youtube.com/watch?v=J5wsRkAUEEM&ab_channel=CooperCodes)
 
