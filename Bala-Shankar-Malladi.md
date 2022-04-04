@@ -1,3 +1,7 @@
+### Monday, March 28, 2022
+
+* Worked on the footer actions button.
+
 ### Thursday, March 24,2022
 
 * Working on Github auth0 login button for security purposes.
