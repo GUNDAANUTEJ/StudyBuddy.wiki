@@ -31,7 +31,8 @@
 * Working on backend app.js. Solved running errors. Added bottom links at the bottom on the front-end opening page.
 
 #### Saturday, February 18, 2022
-* Worked on milestone : Implement Initial Actions/Features. Created GitHub Actions yaml file, Google Analytics and submitted
+* Worked on [milestone : Implement Initial Actions/Features](https://nwmissouri.instructure.com/courses/42581/assignments/646352)
+* Created GitHub Actions yaml file, Google Analytics and submitted
 
 #### Friday, February 17, 2022
 * Working on Github Actions and committed the file.
