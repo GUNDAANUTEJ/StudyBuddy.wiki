@@ -1,12 +1,35 @@
 #### Sunday, April 17, 2022
 * Meeting with my group members for discussion and preparation on presentation which is going to be on next Monday.
 
+#### Friday, April 15, 2022
+* Attended for presentation and gave insights [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/337405)
+
+#### Wednesday, April 13, 2022
+* Attended for presentation and gave insights [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/337404)
+* Submitted [Quick Quiz](https://nwmissouri.instructure.com/courses/42581/quizzes/196844) in the class.
+
+#### Monday, April 11, 2022
+* Attended for presentation and gave insights [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/337391)
+
 #### Sunday, April 10, 2022
 * Working on power point presentation for the project.
+
+#### Friday, April 08, 2022
+* Attended for presentation and gave insights [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/337228)
+* Submitted [Milestone: Final Demo/Presentation](https://nwmissouri.instructure.com/courses/42581/assignments/645971)
+
+#### Wednesday, April 06, 2022
+* Attended for presentation and gave insights [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/336775)
+
+#### Monday, April 04, 2022
+* Attended for presentation and gave insights [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/336396)
 
 #### Sunday, April 03, 2022
 * Working on [Milestone: Final Demo/Presentation](https://nwmissouri.instructure.com/courses/42581/assignments/645971)
 * Attending for the presentation and gave insights.
+
+#### Wednesday, March 30, 2022
+* Attended for presentation and gave insights [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/335803)
 
 #### Monday, March 28, 2022
 * Updating the footer with wiki and actions buttons which will navigate to corresponding pages. [Footer](https://study-buddy-frontend.herokuapp.com/)
