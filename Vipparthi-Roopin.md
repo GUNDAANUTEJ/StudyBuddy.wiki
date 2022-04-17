@@ -4,7 +4,7 @@
 
 ### Friday, March 4th,2022.
 
-* Made a group work on Release-Beta assignment for submission. [Release-Beta(https://nwmissouri.instructure.com/courses/42581/assignments/646086)
+* Made a group work on Release-Beta assignment for submission. [Release-Beta](https://nwmissouri.instructure.com/courses/42581/assignments/646086)
 
 ### Monday, February 28th,2022.
 
