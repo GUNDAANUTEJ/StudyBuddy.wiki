@@ -1,3 +1,34 @@
+### Sunday, April 17, 2022
+
+* Collaborated with the team and prepared for the presentation.
+
+### Friday, Apri 15, 2022
+
+* Attended the presentation given by sec 03, grp 09- a class reminder and sec 01, grp 08- Bills on time.
+* Shared my feedback
+
+### Wednesday, April 13, 2022
+
+* Attended the presentation given by sec 03, grp 04- quotes and sec 03, grp 06- To-Do-List.
+* Shared my feedback.
+* Taken the quick quiz.
+
+### Monday, April 11, 2022
+
+* Attended the presentation given by sec 03, grp 03- featured developers and sec 03, grp 01- bearcat events.
+* Shared my feedback
+
+### Friday, April 08, 2022
+
+* Attended the presentation given by sec 01, grp 04- connect company and sec 03, grp 05- Featured Location.
+* Shared my feedback
+* Worked with the team and submitted the milestone final demo
+
+### Wednesday, April 06, 2022
+
+* Attended the presentation given by sec 01, grp 03- intern manager and sec 01, grp 01- HandIn handout.
+* Shared my feedback
+
 ### Friday, April 01, 2022
 
 * Attended the presentation and shared the feedback
