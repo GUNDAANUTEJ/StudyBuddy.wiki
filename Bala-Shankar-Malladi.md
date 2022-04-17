@@ -1,3 +1,8 @@
+### Friday, April 01, 2022
+
+* Attended the presentation and shared the feedback
+* Worked on group milestones.
+
 ### Monday, March 28, 2022
 
 * Worked on the footer actions button.
