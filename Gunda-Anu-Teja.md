@@ -18,6 +18,9 @@
 #### Saturday, March 19, 2022
 * Working on [Swagger](https://app.swaggerhub.com/apis/school527/studybuddydoc-api/1.0.0) with [Swagger Api](https://support.smartbear.com/swaggerhub/docs/tutorials/writing-swagger-definitions.html)
 
+#### Wednesday, March 16, 2022
+* Worked on [Milestone: Quality Reviews Started](https://nwmissouri.instructure.com/courses/42581/assignments/646514)
+
 #### Friday, March 04, 2022
 * Made a group work on Release-Beta assignment for submittion. [Release-Beta](https://nwmissouri.instructure.com/courses/42581/assignments/646086) 
 
