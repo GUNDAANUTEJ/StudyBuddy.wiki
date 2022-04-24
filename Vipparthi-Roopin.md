@@ -1,24 +1,24 @@
-#### Friday, April 22, 2022
+### Friday, April 22, 2022
 
 * Attended todays [presentation](https://nwmissouri.instructure.com/courses/42581/assignments/673369/submissions/37614) online by Sec03-08, Sec03-10.
 
 
-#### Wednesday, April 20, 2022
+### Wednesday, April 20, 2022
 
 * Attended todays [presentation](https://nwmissouri.instructure.com/courses/42581/assignments/673368/submissions/37614) online by Sec01-06, Sec01-07.
 
 
-#### Monday, April 18, 2022
+### Monday, April 18, 2022
 
 * Attended in-person class for presenting the project presentation and also presentation by Sec01-05 [Presentation](https://nwmissouri.instructure.com/courses/42581/assignments/674904/submissions/37614)
 
 
-#### Sunday, April 17, 2022
+### Sunday, April 17, 2022
 
 * Meeting with my group members for preparation on presentation, which is going to be on next Monday(tomorrow).
 
 
-#### Friday, April 15, 2022
+### Friday, April 15, 2022
 
 * Attended for presentation and gave insights Sec01-08, Sec03-09 [Presentation](https://nwmissouri.instructure.com/courses/42581/discussion_topics/337405)
 
