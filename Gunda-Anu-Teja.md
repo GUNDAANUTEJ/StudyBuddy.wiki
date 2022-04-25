@@ -1,3 +1,14 @@
+#### Friday, April 22, 2022
+* Attended for [presentation](https://nwmissouri.instructure.com/courses/42581/assignments/673369/submissions/37614) and gave in-sites for the groups Sec03-08, Sec03-10.
+
+#### Wednesday, April 20, 2022
+* Attended for [presentation](https://nwmissouri.instructure.com/courses/42581/assignments/673368/submissions/37614) and gave in-sites for the group Sec01-06, Sec01-07.
+
+#### Monday, April 18, 2022
+* Today we gave [Presentation](https://nwmissouri.instructure.com/courses/42581/assignments/674904/submissions/37614) in-person.
+* Presentation link in [project repository](https://github.com/GUNDAANUTEJ/StudyBuddy/blob/main/Presentation.pptx)
+* Submitted in-sites for GDP2-Sec1-05.
+
 #### Sunday, April 17, 2022
 * Meeting with my group members for discussion and preparation on presentation which is going to be on next Monday.
 
